@@ -1,6 +1,17 @@
 {
  "releases": [
   {
+   "version": "1.2.0",
+   "build": 12,
+   "minSdk": 26,
+   "url": "https://github.com/Miq313/HawzaNotes-Android-releases/releases/download/v1.2.0/HawzaNotes-1.2.0.apk",
+   "size": 3790086,
+   "sha256": "7dec1d08dda449d6bc3c41c4b8a1fcc57db0c88bf6beb2509046c5073bbde6b3",
+   "notes": [
+    "**Its name to Android is com.muhaajireen.hawzanotes,** and it looks for updates at android.updates.hawzanotes.muhaajireen.com. Nothing else has changed."
+   ]
+  },
+  {
    "version": "1.1.0",
    "build": 11,
    "minSdk": 26,
