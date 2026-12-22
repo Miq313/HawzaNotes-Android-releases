@@ -1,6 +1,17 @@
 {
  "releases": [
   {
+   "version": "1.3.0",
+   "build": 13,
+   "minSdk": 26,
+   "url": "https://github.com/Miq313/HawzaNotes-Android-releases/releases/download/v1.3.0/HawzaNotes-1.3.0.apk",
+   "size": 3790086,
+   "sha256": "2dedd04ba22c7d6ada2142e80e4309acaddad6511723a129db44d14e7a6ff753",
+   "notes": [
+    "**Names a Windows computer can keep.** A new notebook or note whose name has \\ * ? \" < > | gets \"-\" in its file's name instead, as \":\" and \"/\" already did, and a name never ends in a dot or space. A name Windows keeps for itself, like \"Con\", gets a \"-\" after it. The note's title stays as you typed it. Every Hawza Notes app will name files this way."
+   ]
+  },
+  {
    "version": "1.2.0",
    "build": 12,
    "minSdk": 26,
