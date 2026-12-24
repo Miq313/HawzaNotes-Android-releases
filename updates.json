@@ -1,6 +1,39 @@
 {
  "releases": [
   {
+   "version": "1.4.0",
+   "build": 14,
+   "minSdk": 26,
+   "url": "https://github.com/Miq313/HawzaNotes-Android-releases/releases/download/v1.4.0/HawzaNotes-1.4.0.apk",
+   "size": 4477452,
+   "sha256": "2fb1a78617498ea91bfbc2b0d91bcc443d70ad058f45251f1d326dcc3f189df2",
+   "notes": [
+    "**Manage your library on the phone.** \"+\" on home makes a notebook or a folder. Press and hold a notebook, note or folder to rename it, move it or delete it; tap a folder's name for its menu. A notebook's menu also has Colour… (every shade, as on the iPhone) and Teacher and Classes…, where you set the teacher and the class times.",
+    "**Deleting is never final.** What you delete goes to Recently Deleted, at the foot of the library, and Undo shows for a few seconds. Restore puts one thing back; Restore All brings back what was deleted together.",
+    "**A notebook's notes:** New Note and Sort in the bar (Name, Date Created, Date Changed or My Order, ascending or descending), Set as Textbook for a PDF, Move Up and Down in My Order, and a swipe to delete.",
+    "**Notes while you record.** The recording screen has room to type as the lecture goes. Each paragraph keeps the moment you began it, so in the saved note Play from Here plays the lecture from there, and photos of the board go in among your paragraphs at their moments. What you type is kept as you go, so nothing is lost if the phone turns off.",
+    "**Record Into.** The button beside Record (or a long press on Record) asks which notebook first. A recording made into a notebook, or for the class that's on, is named for it, as on the iPhone: \"Fiqh 23 Dec 2026\".",
+    "**Tests and reminders made on the phone.** + on the Agenda makes a New Test (its day, colour and term) or a New Reminder (a day if you like, a colour and a line of notes). Tap one to change it, give a test its grade, or tick a reminder; swipe a reminder to the right to tick it, or either to the left to delete it, with Undo. They sync to your Mac and iPad as theirs do.",
+    "**Name a star, or take it off.** In Stars, press and hold an ayah or a starred part of a note for Rename… and Remove Star, or swipe it to the left. Undo puts it back.",
+    "**Duplicate and Version History.** Press and hold a note for Duplicate and Version History…. The versions your Mac and iPad keep are listed by day and time; open one to read it, and Restore as Copy puts it beside the note without changing the note. The phone keeps a version too, before it changes a note.",
+    "**Export a note.** The note's menu has Export as PDF…, Export Outline… (the note as text, as the Mac writes it) and, for a spreadsheet, Export as CSV…, to send to Drive, Files, mail or a chat.",
+    "**The Qur'an, to read and search.** Home's Study section has Qur'an: every surah, and a field that searches the Arabic (without its marks) and both translations, or goes straight to a passage typed as you'd say it: \"baqarah 255\", \"yaseen 1-5\", \"یس ۱-۵\", even misspelt. Read a surah ayah by ayah with the English, the Persian or both, and star an ayah with a tap. A starred ayah in Stars now opens where it is in its surah.",
+    "**Edit any page note, with the iPhone's bar.** Edit now opens every page note, even one with a table, a drawing or ayahs: what the phone can't change is kept just as it was. At the bottom are Undo, Redo, Format and Insert, as on the iPhone. Format has the styles, lists and alignment; bold, italic, underline and strike-through; superscript and subscript; highlight, text colour, font and size; spacing, Clear Formatting and links. Insert has Ayah, Picture, Footnote, Link, Divider and Table of Contents. Typing \"@\" after a space opens the Qur'an to put in an ayah. Symbols has the transliteration letters (ā, ḥ, ʿ…), the Arabic marks, honorifics such as ﷺ and (ع), and Persian punctuation. Add to Test puts the words you chose on a test. Footnotes are numbered as the Mac numbers them and written at the foot of the page.",
+    "**A note's contents.** Contents in a note's bar lists its headings and mind maps, or a canvas's maps and sections in reading order, as deep as you choose (Titles, +1, +2 or All), or every note's in the notebook. Tap one to go there. A line written while the lecture was recorded has its moment: tap it to play from there.",
+    "**What's on a test.** A test on the Agenda says how much is marked for it (\"3 items\"), and its page lists it all, note by note, in the order it comes in each note. Tap one to open the note there.",
+    "**A test's Study Sheet.** The page button on a test shows everything on it as one clean page, by notebook and note: each point with its sub-points, each ayah in Arabic with its translations, and a PDF's highlights with their page. Share it as a PDF on A4 paper.",
+    "**Study in Place.** Turn it on from a test's page, and every note dims what isn't on that test: paragraphs, tables, a PDF's pages, and on a canvas each point, line and box. A bar over the note says which test, in its colour, with Stop. Marked words now show in their test's colour in a note, as on the iPhone.",
+    "**The study timer.** Study Timer on home, or in a note's menu: work and break in rounds, with a long break every few rounds if you like, and a scene that goes with it: a tree that grows through the seasons, or paper airplanes filling a cloud that says who the session is dedicated to. A soft chime at each change, or a notification while you're in another app. While it goes, a pill in the note's bar and on home shows the time left. If you like, leaving the app or not touching it fails a work stretch. It's this phone's own: it doesn't sync.",
+    "**Find in Note.** From a note's menu: type, and every match is marked, the one shown in orange, with \"3 of 12\" and the arrows to go through them. It finds a word the way the library's search does, so harakat and the shapes of ی and ک don't matter. In the editor it's Find and Replace, with Replace and All, each undone in one step.",
+    "**Subtitles while a recording plays.** Turn on CC beside the time in the audio bar, and the line being said shows over the bar with the one before it, as on the iPhone, Farsi from the right.",
+    "**Word Count.** In a note's menu, or over words you've chosen: words, characters and characters without spaces, as on the iPhone. An ayah's name, a sticker or a footnote's number isn't counted as your words.",
+    "**The Agenda as a month.** The calendar button in the Agenda's bar shows the month, in the Iranian calendar, the Gregorian or both, with each day's tests, reminders and classes. Tap a day to see what's on it and to make a reminder or a test on that day. The list button goes back.",
+    "**A recording stays on home.** While one is going, home shows it at the top with its time, Pause and Stop, and you can read your notes meanwhile; tap it to go back to the recording.",
+    "**Footnotes numbered as the Mac numbers them**, in the order their marks come, on the note, in its PDF and in its outline. They followed the order they were stored in, which can differ.",
+    "**Sync sends a rename or a move as one.** A renamed notebook stays the same notebook in Google Drive, so nothing uploads again and your other devices follow the new name."
+   ]
+  },
+  {
    "version": "1.3.0",
    "build": 13,
    "minSdk": 26,
