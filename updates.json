@@ -1,6 +1,21 @@
 {
  "releases": [
   {
+   "version": "1.5.0",
+   "build": 15,
+   "minSdk": 26,
+   "url": "https://github.com/Miq313/HawzaNotes-Android-releases/releases/download/v1.5.0/HawzaNotes-1.5.0.apk",
+   "size": 5145300,
+   "sha256": "5c7487d19bd45597793f33207681d7716fccf6e7c95be2ededbb1156ca323c5c",
+   "notes": [
+    "**Export as Excel Workbook.** A spreadsheet's menu has Export as Excel Workbook…, as on the iPhone: its words and numbers, bold and colours, merged cells, widths and frozen rows, in the order you sorted it, ready for Excel, Numbers or Google Sheets.",
+    "**Translations in Find.** Find in a note, the editor's Find and Replace, and Search have a Translations switch, as on the iPhone: one English word also finds its Farsi words, and one Farsi or Arabic word its English (khums finds خمس), in teal. The words looked for show under the field; touch one to leave it out. Replace never changes a translation's match. The word list is the Mac's, from Wiktionary.",
+    "**Find in a PDF.** Find opens on a PDF note: it finds the words your Mac read off a scanned book (even Farsi it read as Arabic), the PDF's own words on Android 15 (or 12 to 14 with Google's PDF update), text boxes, and highlights. Each match is marked where it is on the page.",
+    "**Find in a page's side note.** Find counts the words in a PDF page's side note too, and opens it at the match, marked.",
+    "**Search finds a PDF's pages.** The words of a scanned book your Mac read, and a PDF's own words on Android 15, are found in Search too, up to three on a page, each saying its page."
+   ]
+  },
+  {
    "version": "1.4.0",
    "build": 14,
    "minSdk": 26,
